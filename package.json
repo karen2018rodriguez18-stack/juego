@@ -1,0 +1,12 @@
+{
+  "name": "juego",
+  "version": "1.0.0",
+  "main": "juego.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node juego.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
