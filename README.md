@@ -1,4 +1,7 @@
+
+
 # 🎮 Piedra, Papel o Tijera - Juego por Consola
+  ## Nota el juego se encuentra en la Rama Master
 
 Un juego clásico de Piedra, Papel o Tijera desarrollado en JavaScript para Node.js. El primer jugador en ganar 2 rondas se convierte en el campeón.
 
@@ -23,4 +26,4 @@ node --version
 
 git clone <url-del-repositorio>
 cd juego
-**npm start** para ejecutar el juego
+**npm start** para ejecutar el juego en la Rama Master
