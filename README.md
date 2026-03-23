@@ -20,3 +20,7 @@ El juego consta de un máximo de 3 rondas, y el primer jugador en alcanzar **2 v
 Para verificar que tienes Node.js instalado, ejecuta:
 ```bash
 node --version
+
+git clone <url-del-repositorio>
+cd juego
+**npm start** para ejecutar el juego
